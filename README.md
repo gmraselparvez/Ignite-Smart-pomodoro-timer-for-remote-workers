@@ -2,7 +2,7 @@
 
 <img src="docs/assets/Ignite.png" />
 
-# Ignite
+# Ignite – Smart pomodoro timer for remote workers
 
 ### Focus. Track. Deliver.
 
