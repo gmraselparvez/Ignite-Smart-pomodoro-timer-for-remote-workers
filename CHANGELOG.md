@@ -2,6 +2,72 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [5.2] — 2026-12-26
+**Added**
+- Guided breaks: the Ignite ember acts out two to six short moves, with a cue and a countdown for each. The rest of the break is free time.
+- Breathing as a new wellness topic, and new moves: rest your eyes under your palms, loosen your jaw, refill your glass.
+- An optional chime when a move is done, so you can look away or close your eyes.
+- **Try a break** in Settings → Wellness. It isn't timed or saved.
+- Choose how often you're reminded to move while you focus: every 20, 30, 45 or 60 minutes.
+
+**Changed**
+- The Wellness page shows each topic as a picture you can switch on or off.
+- Moves change from break to break instead of repeating at random.
+
+## [5.1]
+- A task's own rate is now used in reports, Today and invoices. Tasks without one use the project rate, as before. Invoices you already made keep their amounts.
+- Reports show what each task earned, and its rate when that differs from the project's.
+- Invoice PDFs list each task's rate and amount when a project has more than one rate.
+- Fixed: report PDFs could show a fixed price in the wrong currency when projects used different ones.
+
+## [5.0.1]
+- Fixed: fixed-price work was counted twice in Reports and Today. The price now counts once, on the day the task is completed.
+- Fixed: invoices billed the hours of unfinished fixed-price tasks, and the full price again later. They are now left out until the task is completed, and the New invoice window lists what was left out.
+- Fixed: a task in a fixed-price project had no place to enter its price.
+- Fixed: the daily earnings chart left out fixed prices.
+
+## [5.0]
+Every screen has been redesigned. Your existing data opens in the new version.
+
+**Changed**
+- One timer everywhere: the current task and the clock sit at the top of every page, so you can start, pause, switch task and finish from anywhere.
+- **Today** replaces Overview: focused time, a timeline of the day, what is up next, and overdue invoices.
+- Tasks are grouped by due date, project, priority or status, with quick add, search and filters.
+- Reports have Summary, Entries and By week views, and one Export menu.
+- Invoices open next to a live page preview.
+- Settings are split into nine short pages with plain descriptions.
+- The break screen, menu bar and meeting notes panel follow the same design.
+- Light and dark mode are both designed, and you can fix the app to either one.
+- Fields and menus have visible labels that VoiceOver also reads.
+- "Finish" saves the time and starts the break. "Stop and save, no break" and "Discard this time" are in the timer's options menu.
+
+**Added**
+- Back up everything to a file and restore it, under Settings → Backup. A safety copy is made before each restore.
+- CSV export of every time entry, next to the summary CSV.
+- A confirmation before anything is deleted or tracked time is discarded.
+
+**Fixed**
+- Invoice numbers could repeat after an invoice was deleted.
+- Amounts in different currencies were added together. They are now shown separately, and a new invoice asks for one currency.
+- Reports included one day too many in the per-day chart.
+
+## [3.8 – 4.1]
+- Fixed the crashes in Reports, most often with "Last month". One cause was time left behind by deleted tasks, which is now cleaned up.
+
+## [3.7]
+- Report date filters now show only the time inside the chosen range. Before, they showed all-time totals.
+- Fixed a crash when choosing "Last month".
+
+## [3.6]
+- Reports have three views: a summary, a list of time entries, and a project-by-week grid.
+- Edit the length and date of any time entry. Totals, reports and invoices follow.
+- A task's target time takes hours and minutes instead of only minutes.
+
+## [3.5]
+- The Invoices page shows what is outstanding, overdue and paid.
+- Mark invoices as Draft, Sent or Paid. Unpaid invoices past their due date are flagged as Overdue.
+- Status badges on every invoice, and a filter.
+
 ## [3.4] — 2026-07-06
 - Overview stat cards now have a fixed height, so cards with two-line titles no longer change height when the window is resized.
   
