@@ -152,7 +152,7 @@ Ignite only asks for what a feature needs, when you use it:
 | Automation (Safari/Chrome) | Closing distracting tabs during blocking |
 | Network | AI meeting minutes (only when you press "Write minutes") |
 
-All your data stays on your Mac. Your work leaves your device only when you ask for AI minutes, which sends that meeting's notes and transcript to Anthropic using your own API key.
+All your data stays on your Mac. Your work leaves your device only when you ask for AI minutes, which sends that meeting's notes, transcript, date and participants to Anthropic using your own API key.
 
 ## Optional: AI meeting minutes
 
