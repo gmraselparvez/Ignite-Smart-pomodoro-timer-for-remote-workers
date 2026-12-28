@@ -6,13 +6,14 @@
 
 ### Focus. Track. Deliver.
 
-A distraction-free **macOS** menu-bar app that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
+A distraction-free app for **macOS** and **Windows** that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
 ![Version](https://img.shields.io/badge/version-5.3-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
+![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.1%20beta-0078D4)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
-**[⬇ Download the latest version](../../releases/latest)**
+**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.1.0.exe)**
 
 </div>
 
@@ -20,9 +21,21 @@ A distraction-free **macOS** menu-bar app that combines focus sessions, project 
 
 ## What is Ignite?
 
-Ignite lives in your menu bar. Start a focus session and it tracks your deep work, keeps you honest with smart breaks, blocks distractions, helps you take meeting notes, and turns all of it into reports and client-ready invoices.
+Ignite lives in your menu bar on a Mac, and by the clock in your taskbar on Windows. Start a focus session and it tracks your deep work, keeps you honest with smart breaks, blocks distractions, helps you take meeting notes, and turns all of it into reports and client-ready invoices.
 
-Everything runs **locally on your Mac** — no account, no cloud, no tracking.
+Everything runs **locally on your computer** — no account, no cloud, no tracking.
+
+## Now on Windows (beta)
+
+**Ignite for Windows 1.1** is here, with the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
+
+- **Free transcription and minutes** run on your PC, with no account and no cost.
+- **Blocking** minimizes distracting apps, and closes distracting websites in Chrome, Edge and Firefox.
+- **Work app prompt** asks to start the timer when you're working without it.
+
+It's a beta. It was tested on Windows test machines, but not yet on many everyday PCs. If something looks wrong, please [report it](../../issues). See [how to install it](#windows-beta).
+
+Apart from the Windows installation steps, the rest of this page describes the Mac version. Some details differ on Windows.
 
 ## What's new in version 5
 
@@ -130,6 +143,8 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 
 ## Installation
 
+### Mac
+
 1. Download **`Ignite.dmg`** from the [latest release](../../releases/latest).
 2. Open the DMG and drag **Ignite** into your Applications folder.
 3. **First launch:** macOS shows a warning because the app isn't distributed through the App Store. You only need to do this once per download:
@@ -138,13 +153,24 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 
 **Updating from an older version?** Quit Ignite, drag the new one into Applications, and choose **Replace**. Save a backup first if your version has **Settings → Backup**.
 
-### Requirements
-- macOS 14 (Sonoma) or later
-- Apple silicon or Intel Mac
+**Requirements:** macOS 14 (Sonoma) or later, on an Apple silicon or Intel Mac.
+
+### Windows (beta)
+
+1. Download **`Ignite-Setup-1.1.0.exe`** from the [latest release](../../releases/latest) and open it.
+2. Windows shows a warning because the app isn't signed yet. Click **More info**, then **Run anyway**.
+3. To record and transcribe meetings, open **Settings → Meetings** and download **Speech to text** (377 MB). For free minutes, download **Free minutes** too (2.5 GB). You only do this once.
+
+**Requirements:** 64-bit Windows 10 or 11, on an Intel or AMD processor.
+
+**Good to know**
+- Minutes for a long meeting can take half an hour or more on a PC without a graphics card. You can keep working meanwhile.
+- Check the minutes before you share them. They can repeat a task or list an open question as a decision.
+- These haven't been tested yet: recording both sides of a real call, more than one monitor, blocking websites in Brave, Opera and Vivaldi, and meetings in languages other than English.
 
 ---
 
-## Permissions
+## Permissions on a Mac
 
 Ignite only asks for what a feature needs, when you use it:
 
@@ -157,7 +183,7 @@ Ignite only asks for what a feature needs, when you use it:
 
 All your data stays on your Mac. If you choose the Anthropic API for minutes instead, pressing **Write minutes** sends that meeting's notes, transcript, date and participants to Anthropic using your own API key. On macOS 14 and 15, Apple may process speech on its own servers for languages your Mac can't transcribe itself.
 
-## Optional: AI meeting minutes
+## Optional: AI meeting minutes on a Mac
 
 **Free:** on macOS 26 or later, on a Mac with Apple silicon and Apple Intelligence turned on, minutes are written on your Mac. There's no key to add and nothing to pay. Apple's model is a small one, so check names and tasks before you share the minutes. It doesn't support every language, and Ignite tells you when it can't write in yours.
 

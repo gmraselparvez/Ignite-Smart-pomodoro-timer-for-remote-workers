@@ -2,6 +2,9 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.1 beta] — 2026-12-28
+The first public version of Ignite for Windows, with the timer, projects, clients, tasks, breaks, blocking, the work app prompt, meeting notes, reports, invoices and backups. Transcription and minutes are free and run on your PC.
+
 ## [5.3] — 2026-12-28
 **Added**
 - **Work app prompt.** When you work in an app like Figma, Xcode or CapCut and no timer is running, Ignite asks if you want to start it, with a popup or a notification. Choose the apps and how often it asks in Settings → Work apps.
