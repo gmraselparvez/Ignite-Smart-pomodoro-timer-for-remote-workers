@@ -8,7 +8,7 @@
 
 A distraction-free **macOS** menu-bar app that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
-![Version](https://img.shields.io/badge/version-5.2-orange)
+![Version](https://img.shields.io/badge/version-5.3-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
@@ -28,6 +28,8 @@ Everything runs **locally on your Mac** — no account, no cloud, no tracking.
 
 - **Every screen is redesigned**, in light and dark mode.
 - **One timer everywhere** — the current task and the clock stay at the top of every page.
+- **Free AI minutes** — new in 5.3. Your Mac writes the meeting summary itself, with no API key and no cost.
+- **Work app prompt** — new in 5.3. Ignite asks to start the timer when you're working without it.
 - **Guided breaks** — the Ignite ember acts out a few short moves for you to follow.
 - **Task rates** — a task can have its own rate, used in reports and invoices.
 - **Backup and restore** — save all your work to one file.
@@ -40,7 +42,7 @@ See the full list in the **[changelog](CHANGELOG.md)**.
 - 🧘 **Smart breaks** — guided moves for your eyes, posture and breathing, and breaks that wait until your meeting ends.
 - 🚫 **Distraction blocking** — block apps & websites while you focus, at set hours, or for the next hour.
 - 📁 **Projects, clients & tasks** — priorities, due dates, billing, and tracked time you can edit.
-- 🎙️ **Meetings & AI minutes** — notices calls, transcribes on your Mac, and writes structured minutes.
+- 🎙️ **Meetings & AI minutes** — notices calls, transcribes on your Mac, and writes structured minutes for free on macOS 26 or later.
 - 📊 **Reports** — time per day and by project; export to A4 PDF or CSV.
 - 🧾 **Invoices** — made from tracked time, fully editable, with your branding and a live preview.
 - ☀️ **Today** — focused time, a timeline of your day, earnings, your streak, and what is up next.
@@ -74,6 +76,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 - **The timer is on every page.** Start, pause, switch task or finish without leaving what you are doing. The line below it burns down like a fuse.
 - **Switch tasks anytime.** Ignite saves the time so far to the task you were on, then moves to the new one.
 - Prefer open-ended work? Use the **count-up timer** instead of a fixed focus session.
+- **Forgot to start?** When you're working in an app like Figma, Xcode or CapCut without a timer, Ignite asks if you want to start it, with a popup or a notification. You choose the apps and how often it asks.
 - The timer stays accurate when your Mac sleeps, and it can **pause while you're idle**. Idle time isn't billed.
 - Need to correct something? **Add, edit or delete time entries**, and Today, Reports and Invoices all follow.
 
@@ -98,8 +101,8 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 
 - Ignite **notices when a call starts**, from your camera, your microphone, or a call app in front.
 - A small **floating panel** opens for people, notes and action items, without taking focus away from your call.
-- You can **record & transcribe** your microphone, fully **on your Mac**, using Apple's speech recognition.
-- Afterward, press **Write minutes** to turn your notes and transcript into a summary, key points, decisions, action items and follow-ups.
+- You can **record & transcribe** your microphone with Apple's speech recognition. The sound itself is never saved. With headphones on, it hears only your side of the call.
+- Afterward, press **Write minutes** to turn your notes and transcript into a summary, key points, decisions, action items and follow-ups. On macOS 26 or later with Apple Intelligence, this is free and happens on your Mac.
 - Add any action item to your **tasks** with one click, **search** past meetings, and **export** a meeting to PDF.
 
 ### 6. Review your work
@@ -147,16 +150,18 @@ Ignite only asks for what a feature needs, when you use it:
 
 | Permission | Why |
 |---|---|
-| Notifications | Session, break and movement reminders |
-| Microphone + Speech | On-device meeting transcription (only while recording) |
+| Notifications | Session, break, movement and work app reminders |
+| Microphone + Speech | Meeting transcription (only while recording) |
 | Automation (Safari/Chrome) | Closing distracting tabs during blocking |
-| Network | AI meeting minutes (only when you press "Write minutes") |
+| Network | AI meeting minutes, only if you choose the Anthropic API |
 
-All your data stays on your Mac. Your work leaves your device only when you ask for AI minutes, which sends that meeting's notes, transcript, date and participants to Anthropic using your own API key.
+All your data stays on your Mac. If you choose the Anthropic API for minutes instead, pressing **Write minutes** sends that meeting's notes, transcript, date and participants to Anthropic using your own API key. On macOS 14 and 15, Apple may process speech on its own servers for languages your Mac can't transcribe itself.
 
 ## Optional: AI meeting minutes
 
-To enable AI-written minutes, add an Anthropic API key in **Settings → Meetings and AI**. It's stored on your Mac and only used when you write minutes.
+**Free:** on macOS 26 or later, on a Mac with Apple silicon and Apple Intelligence turned on, minutes are written on your Mac. There's no key to add and nothing to pay. Apple's model is a small one, so check names and tasks before you share the minutes. It doesn't support every language, and Ignite tells you when it can't write in yours.
+
+**With your own key:** on other Macs, or if you prefer it, choose **Anthropic API** in **Settings → Meetings and AI** and add your key. Anthropic charges for each use. The key is stored on your Mac and only used when you write minutes.
 
 ---
 

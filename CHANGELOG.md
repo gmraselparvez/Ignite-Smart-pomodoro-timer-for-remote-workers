@@ -2,6 +2,24 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [5.3] — 2026-12-28
+**Added**
+- **Work app prompt.** When you work in an app like Figma, Xcode or CapCut and no timer is running, Ignite asks if you want to start it, with a popup or a notification. Choose the apps and how often it asks in Settings → Work apps.
+- **Free AI meeting minutes.** On macOS 26 or later with Apple Intelligence, your Mac writes the minutes itself, with no API key and no cost. The Anthropic API is still there if you prefer it.
+- The notes panel shows what it's hearing while you record.
+
+**Changed**
+- The menu bar icon is now an analog clock showing the current time.
+- Recording uses Apple's newer long-form transcription on macOS 26 or later, which handles long calls and pauses better.
+
+**Fixed**
+- Pressing Stop recording before Save notes lost the transcript.
+- On long calls or after a pause, earlier parts of a transcript could be lost.
+- Closing the notes panel from its title bar left the microphone on. The panel now closes with Not now or Save notes.
+- A second call could replace notes you hadn't saved yet.
+- Recording stopped when headphones were plugged in or taken out.
+- The three-dot button in the menu bar window was smaller than the buttons beside it.
+
 ## [5.2] — 2026-12-26
 **Added**
 - Guided breaks: the Ignite ember acts out two to six short moves, with a cue and a countdown for each. The rest of the break is free time.

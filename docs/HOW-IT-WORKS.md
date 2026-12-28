@@ -1,6 +1,6 @@
 # How Ignite Works
 
-A walkthrough of the app's flow, from starting a session to sending an invoice. It describes version 5.2.
+A walkthrough of the app's flow, from starting a session to sending an invoice. It describes version 5.3.
 
 ---
 
@@ -32,6 +32,8 @@ Clients, Projects and Tasks each have their own page in the sidebar. Tasks can b
 - **Switch tasks anytime** — Ignite saves the time so far and moves to the new task.
 - **Finish** saves the time and starts the break. To save without a break, or to discard the time, open the timer's options menu.
 - Prefer open-ended work? Use the **count-up timer**.
+- Working in an app like Figma or Xcode without a timer? Ignite **asks if you want to start it**. Choose the apps, and a popup or a notification, in **Settings -> Work apps**.
+- The menu bar shows a small **analog clock** with the current time, next to the countdown.
 - Step away and Ignite notices you're idle. Idle time isn't billed, and the timer can pause until you come back.
 - Need to correct something? Add, edit or delete **time entries**. Today, Reports and Invoices follow.
 
@@ -53,8 +55,8 @@ Clients, Projects and Tasks each have their own page in the sidebar. Tasks can b
 
 - Ignite **notices when a call starts** (camera, microphone, or a call app in front).
 - A small **floating panel** opens for people, notes and action items — it never steals focus from your call.
-- Optionally **record & transcribe** your microphone, on your Mac.
-- Afterward, press **Write minutes** to turn notes and transcript into a summary, key points, decisions, action items and follow-ups.
+- Optionally **record & transcribe** your microphone. The sound itself is never saved. With headphones on, it hears only your side of the call.
+- Afterward, press **Write minutes** to turn notes and transcript into a summary, key points, decisions, action items and follow-ups. It's free on macOS 26 or later with Apple Intelligence. You can also use your own Anthropic API key.
 - Add any action item to your tasks in one click. Export the meeting to PDF.
 
 ## 6. Review your work
@@ -78,6 +80,6 @@ Clients, Projects and Tasks each have their own page in the sidebar. Tasks can b
 
 ## Where your data lives
 
-Everything is stored locally on your Mac. **Settings -> Backup -> Show in Finder** opens the folder. There's no sign-in and no cloud sync. Your work leaves your Mac only when you ask for AI minutes, which sends that meeting's notes, transcript, date and participants to Anthropic using your own API key.
+Everything is stored locally on your Mac. **Settings -> Backup -> Show in Finder** opens the folder. There's no sign-in and no cloud sync. If you choose the Anthropic API for minutes instead, pressing **Write minutes** sends that meeting's notes, transcript, date and participants to Anthropic using your own API key. On macOS 14 and 15, Apple may process speech on its own servers for languages your Mac can't transcribe itself.
 
 To keep a copy, choose **Save** in **Settings -> Backup**. You get one file with your clients, projects, tasks, time entries, meetings and invoices. It leaves out your settings, business details and API key. When you restore a backup, Ignite first saves a copy of your current data.
