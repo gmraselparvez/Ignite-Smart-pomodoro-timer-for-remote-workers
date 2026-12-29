@@ -2,6 +2,25 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.2 beta] — 2026-12-29
+- **Sync with your other computers**, Mac or Windows, with Google or a code sent to your email. It's optional.
+- **Welcome steps** for new users.
+
+## [5.4] — 2026-12-29
+**Added**
+- **Sync between computers.** Sign in with Google or a code sent to your email, and your clients, projects, tasks, time, meetings, invoices and settings stay the same on your Macs and PCs. It's optional: without an account, everything stays on your Mac. Meeting transcripts sync only if you turn that on, and your API key, blocked apps and work apps never leave your Mac. See Settings → Sync.
+- **Welcome steps** for new users: a work rhythm, a first task and reminders. Open them again from Settings → General.
+- **New task from the pop-ups.** The work app prompt and the menu bar window can add a task and start on it.
+
+**Changed**
+- The menu bar icon is a stopwatch. It shows a play sign when no timer is running, and fills up while one is.
+
+**Fixed**
+- Quitting Ignite with a timer running or paused lost that session. It's now saved.
+- If Ignite is forced to close, for example by a crash or a power cut, the session is added the next time you open it. At most about the last 20 seconds are lost.
+- In reports, a task with no project and no rate of its own could be charged at another task's rate. It now earns nothing until you give it a rate or a project.
+- The Ocean waves and Fireplace sounds were distorted.
+
 ## [Windows 1.1 beta] — 2026-12-28
 The first public version of Ignite for Windows, with the timer, projects, clients, tasks, breaks, blocking, the work app prompt, meeting notes, reports, invoices and backups. Transcription and minutes are free and run on your PC.
 
