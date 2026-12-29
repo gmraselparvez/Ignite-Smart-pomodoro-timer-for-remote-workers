@@ -8,12 +8,12 @@
 
 A distraction-free app for **macOS** and **Windows** that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
-![Version](https://img.shields.io/badge/version-5.3-orange)
+![Version](https://img.shields.io/badge/version-5.4-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
-![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.1%20beta-0078D4)
+![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.2%20beta-0078D4)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
-**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.1.0.exe)**
+**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.2.0.exe)**
 
 </div>
 
@@ -23,12 +23,15 @@ A distraction-free app for **macOS** and **Windows** that combines focus session
 
 Ignite lives in your menu bar on a Mac, and by the clock in your taskbar on Windows. Start a focus session and it tracks your deep work, keeps you honest with smart breaks, blocks distractions, helps you take meeting notes, and turns all of it into reports and client-ready invoices.
 
-Everything runs **locally on your computer** — no account, no cloud, no tracking.
+Your work is saved **on your computer**. No ads and no tracking. If you use more than one computer, you can sign in to keep them the same. It's optional, and Ignite works fully without an account.
+
+**[ignite.raselparvez.com](https://ignite.raselparvez.com)** · [Privacy policy](https://ignite.raselparvez.com/privacy)
 
 ## Now on Windows (beta)
 
-**Ignite for Windows 1.1** is here, with the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
+**Ignite for Windows 1.2** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
 
+- **Sync with your Mac** — new in 1.2. Sign in on both and your work stays the same on each.
 - **Free transcription and minutes** run on your PC, with no account and no cost.
 - **Blocking** minimizes distracting apps, and closes distracting websites in Chrome, Edge and Firefox.
 - **Work app prompt** asks to start the timer when you're working without it.
@@ -40,6 +43,8 @@ Apart from the Windows installation steps, the rest of this page describes the M
 ## What's new in version 5
 
 - **Every screen is redesigned**, in light and dark mode.
+- **Sync between computers** — new in 5.4. Sign in with Google or an emailed code to keep your Macs and PCs the same.
+- **Welcome steps** — new in 5.4. New users set a work rhythm, a first task and reminders.
 - **One timer everywhere** — the current task and the clock stay at the top of every page.
 - **Free AI minutes** — new in 5.3. Your Mac writes the meeting summary itself, with no API key and no cost.
 - **Work app prompt** — new in 5.3. Ignite asks to start the timer when you're working without it.
@@ -58,6 +63,7 @@ See the full list in the **[changelog](CHANGELOG.md)**.
 - 🎙️ **Meetings & AI minutes** — notices calls, transcribes on your Mac, and writes structured minutes for free on macOS 26 or later.
 - 📊 **Reports** — time per day and by project; export to A4 PDF or CSV.
 - 🧾 **Invoices** — made from tracked time, fully editable, with your branding and a live preview.
+- 🔄 **Sync** — optional: keep your Mac and PC the same, with Google or an emailed code.
 - ☀️ **Today** — focused time, a timeline of your day, earnings, your streak, and what is up next.
 
 ---
@@ -139,6 +145,13 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 - Restore it whenever you need to. Ignite makes a copy of your current data first.
 - A backup leaves out your settings, business details and API key.
 
+### 9. Use it on more than one computer
+
+- Open **Settings → Sync** and sign in with Google or a code sent to your email. Do the same on your other computers.
+- Clients, projects, tasks, time, meetings, invoices, business details and general settings are kept the same on each. You can keep working offline, and changes sync when you're back online.
+- **Meeting transcripts** sync only if you turn that on. Your API key, blocked apps and work apps never leave the computer.
+- To remove everything stored online, choose **Delete my account** on the same page. Your work stays on your computers.
+
 ---
 
 ## Installation
@@ -151,13 +164,13 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
    - **macOS 15 or later:** try to open Ignite, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
    - **macOS 14:** right-click (or Control-click) Ignite, choose **Open**, then click **Open** again.
 
-**Updating from an older version?** Quit Ignite, drag the new one into Applications, and choose **Replace**. Save a backup first if your version has **Settings → Backup**.
+**Updating from an older version?** Quit Ignite, drag the new one into Applications, and choose **Replace**. Save a backup first if your version has **Settings → Backup**. After 5.4 has opened your data, older versions can't open it.
 
 **Requirements:** macOS 14 (Sonoma) or later, on an Apple silicon or Intel Mac.
 
 ### Windows (beta)
 
-1. Download **`Ignite-Setup-1.1.0.exe`** from the [latest release](../../releases/latest) and open it.
+1. Download **`Ignite-Setup-1.2.0.exe`** from the [latest release](../../releases/latest) and open it.
 2. Windows shows a warning because the app isn't signed yet. Click **More info**, then **Run anyway**.
 3. To record and transcribe meetings, open **Settings → Meetings** and download **Speech to text** (377 MB). For free minutes, download **Free minutes** too (2.5 GB). You only do this once.
 
@@ -166,7 +179,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 **Good to know**
 - Minutes for a long meeting can take half an hour or more on a PC without a graphics card. You can keep working meanwhile.
 - Check the minutes before you share them. They can repeat a task or list an open question as a decision.
-- These haven't been tested yet: recording both sides of a real call, more than one monitor, blocking websites in Brave, Opera and Vivaldi, and meetings in languages other than English.
+- These haven't been tested yet: signing in for sync on an everyday PC, recording both sides of a real call, more than one monitor, blocking websites in Brave, Opera and Vivaldi, and meetings in languages other than English.
 
 ---
 
@@ -179,9 +192,9 @@ Ignite only asks for what a feature needs, when you use it:
 | Notifications | Session, break, movement and work app reminders |
 | Microphone + Speech | Meeting transcription (only while recording) |
 | Automation (Safari/Chrome) | Closing distracting tabs during blocking |
-| Network | AI meeting minutes, only if you choose the Anthropic API |
+| Network | Sync, only if you sign in, and AI meeting minutes, only if you choose the Anthropic API |
 
-All your data stays on your Mac. If you choose the Anthropic API for minutes instead, pressing **Write minutes** sends that meeting's notes, transcript, date and participants to Anthropic using your own API key. On macOS 14 and 15, Apple may process speech on its own servers for languages your Mac can't transcribe itself.
+Your data stays on your Mac unless you sign in to sync. Then a copy is stored online, as the [privacy policy](https://ignite.raselparvez.com/privacy) explains. If you choose the Anthropic API for minutes instead, pressing **Write minutes** sends that meeting's notes, transcript, date and participants to Anthropic using your own API key. On macOS 14 and 15, Apple may process speech on its own servers for languages your Mac can't transcribe itself.
 
 ## Optional: AI meeting minutes on a Mac
 
