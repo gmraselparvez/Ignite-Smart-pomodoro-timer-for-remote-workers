@@ -2,6 +2,30 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.5 beta] — 2026-12-30
+**Added**
+- **Report page.** See everything you tracked by day, week, month or any dates, and search it or show one project. Change an entry where it stands: its task, project, note, start, end or length. You can also duplicate, delete or add time.
+- **Save the report as a PDF**, with the days, project and search you have on screen.
+- Time can have a note, and can move to another task.
+
+**Changed**
+- White text on orange buttons.
+
+**Fixed**
+- Buttons, fields and headings line up on every page.
+
+## [5.7] — 2026-12-30
+**Added**
+- **Report page.** See everything you tracked by day, week, month or any dates, and search it or show one project. Change an entry where it stands: its task, project, note, start, end or length. You can also duplicate, delete or add time.
+- **Save the report as a PDF**, with the days, project and search you have on screen.
+- Time can have a note, and can move to another task.
+
+**Changed**
+- White text on orange buttons.
+
+**Fixed**
+- Buttons, fields and headings line up on every page.
+
 ## [Windows 1.4 beta] — 2026-12-30
 **Changed**
 - **Start and end times.** Tracked time now has a start and an end, and you can edit both. The length follows.
