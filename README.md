@@ -8,12 +8,12 @@
 
 A distraction-free app for **macOS** and **Windows** that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
-![Version](https://img.shields.io/badge/version-5.5-orange)
+![Version](https://img.shields.io/badge/version-5.6-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
-![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.3%20beta-0078D4)
+![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.4%20beta-0078D4)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
-**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.3.0.exe)**
+**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.4.0.exe)**
 
 </div>
 
@@ -29,7 +29,7 @@ Your work is saved **on your computer**. No ads and no tracking. If you use more
 
 ## Now on Windows (beta)
 
-**Ignite for Windows 1.3** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
+**Ignite for Windows 1.4** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
 
 - **Updates from inside the app** — new in 1.3. Ignite tells you when a new version is ready and installs it when you say so.
 - **Sync with your Mac** — new in 1.2. Sign in on both and your work stays the same on each.
@@ -44,6 +44,7 @@ Apart from the Windows installation steps, the rest of this page describes the M
 ## What's new in version 5
 
 - **Every screen is redesigned**, in light and dark mode.
+- **Start and end times** — new in 5.6. Edit when tracked work started and ended, and the length follows.
 - **Updates from inside the app** — new in 5.5. See what changed, then press one button.
 - **Sync between computers** — new in 5.4. Sign in with Google or an emailed code to keep your Macs and PCs the same.
 - **Welcome steps** — new in 5.4. New users set a work rhythm, a first task and reminders.
@@ -172,7 +173,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 
 ### Windows (beta)
 
-1. Download **`Ignite-Setup-1.3.0.exe`** from the [latest release](../../releases/latest) and open it.
+1. Download **`Ignite-Setup-1.4.0.exe`** from the [latest release](../../releases/latest) and open it.
 2. Windows shows a warning because the app isn't signed yet. Click **More info**, then **Run anyway**.
 3. To record and transcribe meetings, open **Settings → Meetings** and download **Speech to text** (377 MB). For free minutes, download **Free minutes** too (2.5 GB). You only do this once.
 

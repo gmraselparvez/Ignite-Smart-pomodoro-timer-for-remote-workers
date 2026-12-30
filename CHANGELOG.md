@@ -2,6 +2,25 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.4 beta] — 2026-12-30
+**Changed**
+- **Start and end times.** Tracked time now has a start and an end, and you can edit both. The length follows.
+- **New calendar** for picking dates. Choose a day and it closes.
+- Welcome steps are only for new users, so they're no longer in Settings.
+
+**Fixed**
+- Entries shorter than a minute can be edited.
+
+## [5.6] — 2026-12-30
+**Changed**
+- **Start and end times.** Tracked time now has a start and an end, and you can edit both. The length follows.
+- **New calendar** for picking dates. Choose a day and it closes.
+- Welcome steps are only for new users, so they're no longer in Settings.
+
+**Fixed**
+- Installing a new version no longer signs you out of sync.
+- Entries shorter than a minute can be edited.
+
 ## [Windows 1.3 beta] — 2026-12-30
 - **Updates from inside the app.** Ignite tells you when a new version is ready, shows what changed, and installs it when you press **Update and restart**. A running session is saved first, and you stay signed in. See Settings → Updates.
 
