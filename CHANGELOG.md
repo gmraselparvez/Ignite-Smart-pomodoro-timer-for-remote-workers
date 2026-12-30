@@ -2,6 +2,18 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.6 beta] — 2026-12-30
+**Changed**
+- **One Report page.** Reports is now part of Report. Switch between entries, a summary with earnings, and hours by week, and the dates and project you picked stay the same.
+- Report can show one client, and Summary and By week can show any day, week or month.
+- **Export** has everything in one menu: entries or the summary, as a PDF or a spreadsheet.
+
+## [5.8] — 2026-12-30
+**Changed**
+- **One Report page.** Reports is now part of Report. Switch between entries, a summary with earnings, and hours by week, and the dates and project you picked stay the same.
+- Report can show one client, and Summary and By week can show any day, week or month.
+- **Export** has everything in one menu: entries or the summary, as a PDF or a spreadsheet.
+
 ## [Windows 1.5 beta] — 2026-12-30
 **Added**
 - **Report page.** See everything you tracked by day, week, month or any dates, and search it or show one project. Change an entry where it stands: its task, project, note, start, end or length. You can also duplicate, delete or add time.

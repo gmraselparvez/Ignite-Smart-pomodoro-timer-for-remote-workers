@@ -8,12 +8,12 @@
 
 A distraction-free app for **macOS** and **Windows** that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
-![Version](https://img.shields.io/badge/version-5.7-orange)
+![Version](https://img.shields.io/badge/version-5.8-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
-![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.5%20beta-0078D4)
+![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.6%20beta-0078D4)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
-**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.5.0.exe)**
+**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.6.0.exe)**
 
 </div>
 
@@ -29,7 +29,7 @@ Your work is saved **on your computer**. No ads and no tracking. If you use more
 
 ## Now on Windows (beta)
 
-**Ignite for Windows 1.5** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
+**Ignite for Windows 1.6** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
 
 - **Updates from inside the app** — new in 1.3. Ignite tells you when a new version is ready and installs it when you say so.
 - **Sync with your Mac** — new in 1.2. Sign in on both and your work stays the same on each.
@@ -44,7 +44,7 @@ Apart from the Windows installation steps, the rest of this page describes the M
 ## What's new in version 5
 
 - **Every screen is redesigned**, in light and dark mode.
-- **Report page** — new in 5.7. Browse tracked time by day, week, month or any dates, edit every entry in place, and save it as a PDF.
+- **One Report page** — new in 5.8. Browse and edit every entry, see a summary with earnings, or hours by week, for any day, week, month or dates. Save it as a PDF or a spreadsheet.
 - **Start and end times** — new in 5.6. Edit when tracked work started and ended, and the length follows.
 - **Updates from inside the app** — new in 5.5. See what changed, then press one button.
 - **Sync between computers** — new in 5.4. Sign in with Google or an emailed code to keep your Macs and PCs the same.
@@ -65,7 +65,7 @@ See the full list in the **[changelog](CHANGELOG.md)**.
 - 🚫 **Distraction blocking** — block apps & websites while you focus, at set hours, or for the next hour.
 - 📁 **Projects, clients & tasks** — priorities, due dates, billing, and tracked time you can edit.
 - 🎙️ **Meetings & AI minutes** — notices calls, transcribes on your Mac, and writes structured minutes for free on macOS 26 or later.
-- 📊 **Reports** — time per day and by project; export to A4 PDF or CSV.
+- 📊 **Report** — every entry, time per day and by project, and hours by week; export to A4 PDF or CSV.
 - 🧾 **Invoices** — made from tracked time, fully editable, with your branding and a live preview.
 - 🔄 **Sync** — optional: keep your Mac and PC the same, with Google or an emailed code.
 - ☀️ **Today** — focused time, a timeline of your day, earnings, your streak, and what is up next.
@@ -101,7 +101,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 - Prefer open-ended work? Use the **count-up timer** instead of a fixed focus session.
 - **Forgot to start?** When you're working in an app like Figma, Xcode or CapCut without a timer, Ignite asks if you want to start it, with a popup or a notification. You choose the apps and how often it asks.
 - The timer stays accurate when your Mac sleeps, and it can **pause while you're idle**. Idle time isn't billed.
-- Need to correct something? **Add, edit or delete time entries**, and Today, Reports and Invoices all follow.
+- Need to correct something? **Add, edit or delete time entries**, and Today, Report and Invoices all follow.
 
 ### 3. Take smart breaks
 
@@ -131,7 +131,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 ### 6. Review your work
 
 - **Today** shows your focused time, a timeline of the day, sessions, meeting time, earnings and streak, along with what is up next, any overdue invoices, and the last 14 days.
-- **Reports** can cover one project, one client or everything, for this week, this month, last month or your own dates.
+- **Report** can cover one project, one client or everything, for any day, week or month, or your own dates.
 - Switch between **Summary**, **Entries** and **By week**.
 - Export a **PDF** with charts, a **summary CSV**, or a **CSV of every entry**.
 
@@ -174,7 +174,7 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
 
 ### Windows (beta)
 
-1. Download **`Ignite-Setup-1.5.0.exe`** from the [latest release](../../releases/latest) and open it.
+1. Download **`Ignite-Setup-1.6.0.exe`** from the [latest release](../../releases/latest) and open it.
 2. Windows shows a warning because the app isn't signed yet. Click **More info**, then **Run anyway**.
 3. To record and transcribe meetings, open **Settings → Meetings** and download **Speech to text** (377 MB). For free minutes, download **Free minutes** too (2.5 GB). You only do this once.
 
