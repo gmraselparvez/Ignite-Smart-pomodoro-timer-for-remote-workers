@@ -2,6 +2,13 @@
 
 All notable changes to Ignite. This project loosely follows [Semantic Versioning](https://semver.org/).
 
+## [Windows 1.3 beta] — 2026-12-30
+- **Updates from inside the app.** Ignite tells you when a new version is ready, shows what changed, and installs it when you press **Update and restart**. A running session is saved first, and you stay signed in. See Settings → Updates.
+
+## [5.5] — 2026-12-30
+**Added**
+- **Updates from inside the app.** Ignite tells you when a new version is ready, shows what changed, and installs it when you press **Update and restart**. A running session is saved first, and you stay signed in. See Settings → Updates.
+
 ## [Windows 1.2 beta] — 2026-12-29
 - **Sync with your other computers**, Mac or Windows, with Google or a code sent to your email. It's optional.
 - **Welcome steps** for new users.

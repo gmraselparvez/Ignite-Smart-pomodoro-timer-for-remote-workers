@@ -8,12 +8,12 @@
 
 A distraction-free app for **macOS** and **Windows** that combines focus sessions, project & task management, automatic time tracking, AI meeting minutes, reporting, and invoicing — built for freelancers and focused professionals.
 
-![Version](https://img.shields.io/badge/version-5.4-orange)
+![Version](https://img.shields.io/badge/version-5.5-orange)
 ![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-000000?logo=apple)
-![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.2%20beta-0078D4)
+![Windows](https://img.shields.io/badge/Windows%2010%2F11-1.3%20beta-0078D4)
 ![Type](https://img.shields.io/badge/app-native%20menu--bar-orange)
 
-**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.2.0.exe)**
+**[⬇ Download for Mac](../../releases/latest/download/Ignite.dmg)** · **[⬇ Download for Windows (beta)](../../releases/latest/download/Ignite-Setup-1.3.0.exe)**
 
 </div>
 
@@ -29,8 +29,9 @@ Your work is saved **on your computer**. No ads and no tracking. If you use more
 
 ## Now on Windows (beta)
 
-**Ignite for Windows 1.2** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
+**Ignite for Windows 1.3** has the same timer, projects, clients, tasks, breaks, meetings, reports and invoices.
 
+- **Updates from inside the app** — new in 1.3. Ignite tells you when a new version is ready and installs it when you say so.
 - **Sync with your Mac** — new in 1.2. Sign in on both and your work stays the same on each.
 - **Free transcription and minutes** run on your PC, with no account and no cost.
 - **Blocking** minimizes distracting apps, and closes distracting websites in Chrome, Edge and Firefox.
@@ -43,6 +44,7 @@ Apart from the Windows installation steps, the rest of this page describes the M
 ## What's new in version 5
 
 - **Every screen is redesigned**, in light and dark mode.
+- **Updates from inside the app** — new in 5.5. See what changed, then press one button.
 - **Sync between computers** — new in 5.4. Sign in with Google or an emailed code to keep your Macs and PCs the same.
 - **Welcome steps** — new in 5.4. New users set a work rhythm, a first task and reminders.
 - **One timer everywhere** — the current task and the clock stay at the top of every page.
@@ -164,15 +166,17 @@ Tasks are grouped by due date, project, priority or status, with quick add, sear
    - **macOS 15 or later:** try to open Ignite, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
    - **macOS 14:** right-click (or Control-click) Ignite, choose **Open**, then click **Open** again.
 
-**Updating from an older version?** Quit Ignite, drag the new one into Applications, and choose **Replace**. Save a backup first if your version has **Settings → Backup**. After 5.4 has opened your data, older versions can't open it.
+**Updating?** From 5.5 on, Ignite tells you when a new version is ready: open **Settings → Updates** and press **Update and restart**. Version 5.4 and older need one last download by hand. Quit Ignite, drag the new one into Applications, and choose **Replace**. Save a backup first if your version has **Settings → Backup**. After 5.4 has opened your data, older versions can't open it.
 
 **Requirements:** macOS 14 (Sonoma) or later, on an Apple silicon or Intel Mac.
 
 ### Windows (beta)
 
-1. Download **`Ignite-Setup-1.2.0.exe`** from the [latest release](../../releases/latest) and open it.
+1. Download **`Ignite-Setup-1.3.0.exe`** from the [latest release](../../releases/latest) and open it.
 2. Windows shows a warning because the app isn't signed yet. Click **More info**, then **Run anyway**.
 3. To record and transcribe meetings, open **Settings → Meetings** and download **Speech to text** (377 MB). For free minutes, download **Free minutes** too (2.5 GB). You only do this once.
+
+**Updating?** From 1.3 on, Ignite tells you when a new version is ready: open **Settings → Updates** and press **Update and restart**. From 1.2 or older, download the installer once more and open it. Your data stays.
 
 **Requirements:** 64-bit Windows 10 or 11, on an Intel or AMD processor.
 
